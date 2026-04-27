@@ -1,0 +1,23 @@
+D:\Ass3\TO BE DELIVERED\[SOLUTION]\SellingComputerShop\obj\Debug\SellingComputerShop.csproj.AssemblyReference.cache
+D:\Ass3\TO BE DELIVERED\[SOLUTION]\SellingComputerShop\obj\Debug\SellingComputerShop.csproj.CoreCompileInputs.cache
+D:\Ass3\TO BE DELIVERED\[SOLUTION]\SellingComputerShop\bin\Debug\SellingComputerShop.exe.config
+D:\Ass3\TO BE DELIVERED\[SOLUTION]\SellingComputerShop\bin\Debug\SellingComputerShop.exe
+D:\Ass3\TO BE DELIVERED\[SOLUTION]\SellingComputerShop\bin\Debug\SellingComputerShop.pdb
+D:\Ass3\TO BE DELIVERED\[SOLUTION]\SellingComputerShop\obj\Debug\SellingComputerShop.exe
+D:\Ass3\TO BE DELIVERED\[SOLUTION]\SellingComputerShop\obj\Debug\SellingComputerShop.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[SOLUTION]\SellingComputerShop\obj\Debug\SellingComputerShop.csproj.AssemblyReference.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[SOLUTION]\SellingComputerShop\obj\Debug\SellingComputerShop.csproj.CoreCompileInputs.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[SOLUTION]\SellingComputerShop\obj\Debug\SellingComputerShop.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[SOLUTION]\SellingComputerShop\obj\Debug\SellingComputerShop.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[SOLUTION]\SellingComputerShop\bin\Debug\SellingComputerShop.exe.config
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[SOLUTION]\SellingComputerShop\bin\Debug\SellingComputerShop.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[SOLUTION]\SellingComputerShop\bin\Debug\SellingComputerShop.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[TEMPLATE]\SellingComputerShop\bin\Debug\SellingComputerShop.exe.config
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[TEMPLATE]\SellingComputerShop\bin\Debug\SellingComputerShop.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[TEMPLATE]\SellingComputerShop\bin\Debug\SellingComputerShop.pdb
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[TEMPLATE]\SellingComputerShop\obj\Debug\SellingComputerShop.csproj.AssemblyReference.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[TEMPLATE]\SellingComputerShop\obj\Debug\SellingComputerShop.csproj.CoreCompileInputs.cache
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[TEMPLATE]\SellingComputerShop\obj\Debug\SellingComputerShop.exe
+E:\COURSES\Algorithms\[1] [ALL PROBLEMS - CODE]\UNIFIED OUTPUT\DP\[255] Selling Computer Shop\[TEMPLATE]\SellingComputerShop\obj\Debug\SellingComputerShop.pdb
+C:\Users\Mohamed\Downloads\Algo Ass2\[255] Selling Computer Shop\[TEMPLATE]\SellingComputerShop\obj\Debug\SellingComputerShop.exe
+C:\Users\Mohamed\Downloads\Algo Ass2\[255] Selling Computer Shop\[TEMPLATE]\SellingComputerShop\obj\Debug\SellingComputerShop.pdb
